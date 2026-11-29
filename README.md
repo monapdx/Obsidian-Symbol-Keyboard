@@ -11,7 +11,7 @@ Assign Unicode symbols and emoji to your own keyboard and insert them directly i
 3. Restart Obsidian. In **Settings → Community plugins**, enable community plugins if needed, then turn on **Symbol Keyboard**.
 4. Click the keyboard icon in the left ribbon or run **Symbol Keyboard: Open keyboard** from the Command Palette.
 
-## Use
+## Assign Symbols
 
 <img align="left" src="https://raw.githubusercontent.com/monapdx/Obsidian-Symbol-Keyboard/refs/heads/main/edit-keys.gif">
 
@@ -19,3 +19,8 @@ Open a note in Live Preview or Source mode. In the right sidebar, click **Edit k
 
 Click **Done**, click in your note, then click a symbol key. It inserts at the cursor or replaces selected text. The sidebar stays open while you type. Assignments are saved per vault. Your Chrome extension has its own separate layout.
 
+<br clear="left">
+
+## Inserting Symbols
+
+<img src="https://raw.githubusercontent.com/monapdx/Obsidian-Symbol-Keyboard/refs/heads/main/using-symbol-keyboard.gif"
