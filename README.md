@@ -13,7 +13,7 @@ Assign Unicode symbols and emoji to your own keyboard and insert them directly i
 
 ## Use
 
-<img src="https://raw.githubusercontent.com/monapdx/Obsidian-Symbol-Keyboard/refs/heads/main/edit-keys.gif">
+<img align="left" src="https://raw.githubusercontent.com/monapdx/Obsidian-Symbol-Keyboard/refs/heads/main/edit-keys.gif">
 
 Open a note in Live Preview or Source mode. In the right sidebar, click **Edit keys**, choose a specific key, then select a symbol or paste a custom one. Select another key to keep building your layout. Select an occupied key to replace or clear it.
 
