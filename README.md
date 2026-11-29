@@ -23,4 +23,4 @@ Click **Done**, click in your note, then click a symbol key. It inserts at the c
 
 ## Inserting Symbols
 
-<img src="https://raw.githubusercontent.com/monapdx/Obsidian-Symbol-Keyboard/refs/heads/main/using-symbol-keyboard.gif"
+<img src="https://raw.githubusercontent.com/monapdx/Obsidian-Symbol-Keyboard/refs/heads/main/using-symbol-keyboard.gif">
