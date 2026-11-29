@@ -19,6 +19,8 @@ Open a note in Live Preview or Source mode. In the right sidebar, click **Edit k
 
 Click **Done**, click in your note, then click a symbol key. It inserts at the cursor or replaces selected text. The sidebar stays open while you type. Assignments are saved per vault. Your Chrome extension has its own separate layout.
 
+
+
 ## Build from source
 
 The `symbol-keyboard` folder is ready to install. The editable sources are in `source`. To rebuild, run the following from the extracted directory with Node.js installed:
