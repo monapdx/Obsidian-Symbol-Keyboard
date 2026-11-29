@@ -18,13 +18,7 @@ Assign Unicode symbols and emoji to your own keyboard and insert them directly i
 Open a note in Live Preview or Source mode. In the right sidebar, click **Edit keys**, choose a specific key, then select a symbol or paste a custom one. Select another key to keep building your layout. Select an occupied key to replace or clear it.
 
 Click **Done**, click in your note, then click a symbol key. It inserts at the cursor or replaces selected text. The sidebar stays open while you type. Assignments are saved per vault. Your Chrome extension has its own separate layout.
+<br><br><br>
+## Inserting Symbols
 
-
-
-## Build from source
-
-The `symbol-keyboard` folder is ready to install. The editable sources are in `source`. To rebuild, run the following from the extracted directory with Node.js installed:
-
-```sh
-npx --yes esbuild@0.28.2 source/main.js --bundle --format=cjs --platform=node --target=es2020 --external:obsidian --outfile=symbol-keyboard/main.js
-```
+<img src="https://raw.githubusercontent.com/monapdx/Obsidian-Symbol-Keyboard/refs/heads/main/using-symbol-keyboard.gif">
